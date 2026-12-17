@@ -15,7 +15,7 @@
 </style>
 </head>
 <body id="top">
-<header><nav class="wrap" aria-label="Main navigation"><a class="logo" href="#top"><img src="assets/fieldform-mark.svg?v=1" width="34" height="34" alt="">Fieldform</a><div class="navlinks"><a href="#services">Services</a><a href="#semiconductors">Semiconductors</a><a href="#applications">Applications</a><a href="#contact">Contact</a></div></nav></header>
+<header><nav class="wrap" aria-label="Main navigation"><a class="logo" href="#top"><img src="assets/fieldform-mark.svg?v=1" width="34" height="34" alt="">Fieldform</a><div class="navlinks"><a href="#services">Services</a><a href="#technology">Technology</a><a href="#semiconductors">Semiconductors</a><a href="#applications">Applications</a><a href="#contact">Contact</a></div></nav></header>
 <main class="wrap">
 <div class="hero">
 <div><h1>Optimize geometry for physical performance.</h1><p class="lead">Fieldform helps engineering teams turn CAD or measurements into candidate designs, simulate their response, and verify the finalists. Our first industry focus is inverse lithography and semiconductor packaging.</p><a class="button" href="#contact">Discuss a feasibility study</a></div>
@@ -27,6 +27,15 @@
 <article class="card card-body"><h3>Model the physical response</h3><p>Evaluate electromagnetic or mechanical behavior using finite element or boundary element methods as appropriate. Test learned surrogates against high-fidelity solver outputs where simulation cost limits exploration.</p></article>
 <article class="card card-body"><h3>Optimize and verify designs</h3><p>Search for shapes that meet performance and manufacturing constraints. Verify finalists with the reference solver and report the trade-offs against the baseline.</p></article>
 </div></section>
+<section id="technology" aria-labelledby="technology-title">
+<h2 id="technology-title">Technology</h2>
+<p class="intro">We represent candidate geometry, predict its physical response, and optimize it against a target. Each study uses a reference solver to evaluate the final designs and compare them with the baseline.</p>
+<div class="columns">
+<article class="card card-body"><h3>Learned geometry representations</h3><p>Low-dimensional neural shape representations let us optimize over a family of plausible geometries. In inverse scattering, we fit latent surface models to far-field measurements. For deformable 3D shapes, we use local rigidity constraints with diffusion models.</p><div class="links"><a href="https://arxiv.org/abs/2311.07187">Latent surface reconstruction</a><a href="https://arxiv.org/abs/2606.06887">Deformable shape generation</a></div></article>
+<article class="card card-body"><h3>Physics solvers and learned surrogates</h3><p>For 3D electrical impedance tomography, we coupled a neural shape model to a boundary integral equation solver. DiLO pairs a diffusion prior with a neural operator and evaluates the surrogate on fully denoised candidates. For industrial studies, we select a reference solver with the partner, such as finite elements for structural mechanics or a full-wave solver for electromagnetic design.</p><div class="links"><a href="https://arxiv.org/abs/2505.16487">3D interface reconstruction</a><a href="https://arxiv.org/abs/2604.11375">DiLO</a></div></article>
+<article class="card card-body"><h3>Inverse design and verification</h3><p>Shape derivatives connect changes in geometry to changes in the physical response. In inverse lithography, we used ADMM to optimize a binary mask against a target wafer image, with total variation regularization. A lithography pilot can evaluate printed contour error, manufacturability rules, and runtime using the partner’s process model.</p><div class="links"><a href="https://arxiv.org/abs/2209.10814">ADMM for inverse lithography</a></div></article>
+</div>
+</section>
 <section id="semiconductors" class="feature">
 <div><p class="label">Semiconductor focus</p><h2>Inverse lithography</h2><p>Start from a desired wafer pattern and optimize the mask geometry that produces it. A project can compare the printed contours predicted by a reference process model and evaluate edge-placement error and design-rule compliance.</p><p>This focus builds on Haibo Liu’s published work in inverse lithography and research on learned physical surrogates for inverse problems.</p><div class="links"><a href="https://arxiv.org/abs/2209.10814">Inverse lithography paper</a><a href="https://arxiv.org/abs/2604.11375">DiLO preprint</a></div>
 <details><summary>Related proposal: interconnect design</summary><p>For a differential via transition, vary via diameter, spacing, and antipad size under manufacturing constraints. Compare a surrogate-guided search with a solver-driven baseline using the same S-parameter targets, full-wave solve count, and total runtime.</p></details></div>
