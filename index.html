@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fieldform explores electromagnetic inverse design with learned simulators for chip packages and high-speed interconnects.">
+<title>Fieldform — Electromagnetic inverse design with learned simulators</title>
+<style>
+:root{color-scheme:light;--paper:#f4f6f8;--ink:#122130;--muted:#4b5d6f;--line:#cfd9e2;--blue:#164b8a;--navy:#0c2036}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.23em}a:focus-visible{outline:3px solid #4c8fce;outline-offset:5px}.wrap{width:min(1150px,calc(100% - 64px));margin:auto}header{border-bottom:1px solid var(--line)}nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}.brand{font-size:1.3rem;font-weight:750;letter-spacing:-.04em;color:var(--ink);text-decoration:none}.brand::before{content:"";display:inline-block;width:.78em;height:.78em;background:#19538f;margin-right:.5em;vertical-align:.03em;clip-path:polygon(0 0,100% 0,100% 35%,35% 35%,35% 100%,0 100%)}.navlinks{display:flex;gap:1.5rem;flex-wrap:wrap}.navlinks a,.foot a{font-size:.9rem;color:var(--muted)}.hero{padding:84px 0 76px;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:60px}.eyebrow{color:var(--blue);font:600 .875rem/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;margin:0 0 16px}h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.042em}h1{font-size:clamp(2.45rem,4.5vw,4.2rem);max-width:16ch}h2{font-size:clamp(2rem,4vw,3.3rem)}h3{font-size:1.35rem}.intro{font-size:1.15rem;max-width:48ch;color:var(--muted);margin:22px 0 28px}.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.button{display:inline-block;padding:.78rem 1.1rem;background:var(--blue);color:white;text-decoration:none;font-weight:650;border-radius:4px}.button:hover{background:#123b6b}figure{margin:0;min-width:0}canvas{display:block;width:100%;height:auto;background:var(--navy);border-radius:5px}figcaption{font: .85rem/1.5 ui-monospace,monospace;color:var(--muted);padding:.8rem 0 0}section{padding:56px 0;border-top:1px solid var(--line);scroll-margin-top:20px}.sectionhead{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:end;margin-bottom:32px}.sectionhead p,.step p,.research p,.contact p{color:var(--muted);margin:0;max-width:62ch}.steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:5px;background:#fff}.step{padding:24px}.step+.step{border-left:1px solid var(--line)}.step p{margin-top:12px}.metrics{margin:20px 0 0;color:var(--muted)}.research{display:grid;grid-template-columns:1fr 1fr;gap:36px}.research p{margin-bottom:14px}.papers{display:flex;gap:18px;flex-wrap:wrap}.contact{background:#e5edf5;padding:40px;border-radius:6px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px}.contact p{margin-top:12px}.foot{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);padding:24px 0;color:var(--muted);flex-wrap:wrap}@media(max-width:800px){.wrap{width:calc(100% - 36px)}.hero{grid-template-columns:1fr;gap:32px;padding:50px 0}.sectionhead,.research,.contact{grid-template-columns:1fr;gap:18px}.contact{padding:25px}.steps{grid-template-columns:1fr}.step+.step{border-left:0;border-top:1px solid var(--line)}nav{padding:14px 0}.navlinks{gap:1rem}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body id="top">
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top">Fieldform</a><div class="navlinks"><a href="#benchmark">Benchmark</a><a href="#research">Research</a><a href="#contact">Contact</a></div></nav></header>
+<main class="wrap">
+<div class="hero">
+<div><p class="eyebrow">Chip &amp; package design</p><h1>Electromagnetic inverse design with learned simulators</h1><p class="intro">We’re developing learned simulators to search for chip package and high-speed interconnect geometries that meet target electromagnetic responses, with full-wave simulation used for final verification.</p><div class="actions"><a class="button" href="#contact">Discuss a benchmark</a><a href="#benchmark">See the proposed benchmark</a></div></div>
+<figure><canvas id="schematic" width="1000" height="720" role="img" aria-label="Illustrative stack of three circuit board layers, with two vias joining differential traces.">Two vias connect differential traces across a layered board.</canvas><figcaption>Differential via transition · conceptual geometry</figcaption></figure>
+</div>
+<section id="benchmark"><div class="sectionhead"><h2>A differential via benchmark</h2><p>Can a fast model reduce the number of full-wave solves needed to design a differential via transition? The proposed comparison uses the same geometry bounds and S-parameter targets for both workflows.</p></div>
+<div class="steps"><article class="step"><h3>Define the design space</h3><p>Vary via diameter, spacing and antipad size within manufacturing constraints. Use a solver-driven sweep or the team’s existing optimizer as the baseline.</p></article><article class="step"><h3>Screen candidates</h3><p>Fit a surrogate to solver outputs and use it to rank candidates. Send promising or uncertain designs back to the full-wave solver.</p></article><article class="step"><h3>Verify final designs</h3><p>Apply the same full-wave acceptance criteria to both workflows. Compare the final responses and account for the cost of surrogate training.</p></article></div>
+<p class="metrics"><strong>Evaluation:</strong> verified S-parameters, full-wave solve count and total elapsed time. Benchmark results are pending.</p></section>
+<section id="research" class="research"><h2>Research behind Fieldform</h2><div><p>Haibo Liu is a postdoctoral researcher at UT Austin. His work in inverse lithography and electromagnetic inverse problems informs the project’s approach to geometry optimization. DiLO is a related research method for combining fast physical surrogates with inverse optimization.</p><div class="papers"><a href="https://arxiv.org/abs/2604.11375">DiLO preprint</a><a href="https://haibo-research.github.io/">Research and publications</a></div></div></section>
+<section id="contact"><div class="contact"><div><h2>Have a package or interconnect geometry to optimize?</h2><p>If your team spends time on full-wave sweeps for packaging, interconnects or RF design, let’s discuss a representative geometry, its frequency-band targets and your current solver workflow.</p></div><div><a class="button" href="mailto:haibo.liu.research@gmail.com?subject=Fieldform%20benchmark">Email Haibo Liu</a></div></div></section>
+</main><footer class="wrap foot"><span>Fieldform · A research project by Haibo Liu</span><a href="https://haibo-research.github.io/">Academic homepage</a></footer>
+<script>
+const ctx = document.getElementById('schematic').getContext('2d');
+const point = (x, y, z) => [470 + x - y * .72, 320 + x * .30 + y * .41 - z];
+function path(points, stroke, width, fill) {
+  ctx.beginPath();
+  points.forEach(([x, y], index) => index ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+  if (fill) { ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); }
+  ctx.strokeStyle = stroke; ctx.lineWidth = width; ctx.stroke();
+}
+const corners = [[-260,-180],[260,-180],[260,180],[-260,180]];
+for (const z of [-130,-20,100]) {
+  path(corners.map(([x,y]) => point(x,y,z)), '#4b84af', 2, z === 100 ? '#163855' : '#102b44');
+  for(let x=-220;x<=220;x+=44) path([point(x,-180,z),point(x,180,z)], '#254b66', 1);
+  for(let y=-150;y<=150;y+=50) path([point(-260,y,z),point(260,y,z)], '#254b66', 1);
+}
+for (const lane of [-30,38]) {
+  path([point(lane,0,100),point(lane,0,-130),point(lane,140,-130)], '#bd7849', 12);
+  path([point(lane-160,-115,100),point(lane-60,-115,100),point(lane,0,100)], '#f1aa6b', 12);
+  const [x,y] = point(lane,0,100);
+  ctx.beginPath(); ctx.ellipse(x,y,20,12,0,0,Math.PI*2);
+  ctx.fillStyle='#f1aa6b';ctx.fill();ctx.strokeStyle='#ffe0ba';ctx.lineWidth=2;ctx.stroke();
+}
+ctx.fillStyle='#c3d9ec';ctx.font='24px monospace';
+ctx.fillText('DIFFERENTIAL PAIR', 60, 80);
+ctx.fillText('LAYER STACK', 60, 656);
+path([[60,102],[235,102],[318,171]], '#719bbd', 2);
+path([[60,620],[220,620],[306,540]], '#719bbd', 2);
+</script></body></html>
