@@ -7,16 +7,19 @@
 <title>Fieldform — Geometry, Simulation &amp; Design</title>
 <style>
 :root{--bg:#f5f7f8;--ink:#142530;--muted:#495e69;--teal:#006457;--line:#cbd7d9;--dark:#102a32;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--teal);text-underline-offset:.2em}a:focus-visible,input:focus-visible{outline:3px solid #177c74;outline-offset:4px}.wrap{width:min(1160px,calc(100% - 3.5rem));margin:auto}header{border-bottom:1px solid var(--line)}nav,.foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.1rem 0}.logo{font-size:1.35rem;font-weight:800;letter-spacing:-.06em;text-decoration:none;color:var(--ink)}.logo::before{content:"";display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--teal);clip-path:polygon(0 0,100% 0,100% 36%,36% 36%,36% 100%,0 100%)}.navlinks{display:flex;gap:1.2rem;flex-wrap:wrap}.navlinks a{color:var(--ink);font-size:.94rem}.hero{display:grid;grid-template-columns:1fr 1.04fr;gap:4rem;padding:4.6rem 0;align-items:center}h1,h2,h3{line-height:1.12;letter-spacing:-.043em;margin:0}h1{font-size:clamp(2.7rem,5.5vw,5.15rem)}h2{font-size:clamp(2rem,4vw,3.1rem)}h3{font-size:1.32rem}p{margin:.85rem 0;color:var(--muted)}.lead{font-size:1.15rem}.label{font:.875rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin:0 0 .8rem}.button{background:var(--teal);color:white;font-weight:650;text-decoration:none;padding:.75rem 1rem;border-radius:4px;display:inline-block;margin-top:.55rem}.button:hover{background:#004c43}.frame{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:white}figure{margin:0;min-width:0}canvas{display:block;width:100%;height:auto;background:var(--dark)}figcaption{padding:.7rem 1rem;font-size:.875rem;color:var(--muted)}fieldset{border:0;margin:0;padding:0;min-width:0}legend{width:100%;padding:.8rem 1rem 0;font-size:.92rem;font-weight:700}.toggles{display:flex;flex-wrap:wrap;gap:.5rem;padding:.45rem 1rem .85rem}.toggles label{position:relative;cursor:pointer}.toggles input{position:absolute;opacity:0}.toggles span{padding:.34rem .67rem;display:block;border:1px solid var(--line);border-radius:4px}.toggles input:checked+span{background:var(--dark);color:white;border-color:var(--dark)}.toggles input:focus-visible+span{outline:3px solid #177c74;outline-offset:2px}section{border-top:1px solid var(--line);padding:3.25rem 0;scroll-margin-top:1rem}.intro{max-width:67ch;margin:1rem 0 1.6rem}.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.card{background:white;border:1px solid var(--line);border-radius:6px;overflow:hidden}.card-body{padding:1.2rem}.card p:last-child{margin-bottom:0}.feature{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:2.5rem}.links{display:flex;gap:1rem;flex-wrap:wrap}.examples{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}.contact{background:#dfeeea;border-radius:6px;padding:2rem;display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center}.email{overflow-wrap:anywhere}.foot{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}details{margin-top:1rem}summary{cursor:pointer;color:var(--teal);font-weight:650}@media(max-width:850px){.hero,.feature,.contact{grid-template-columns:1fr;gap:1.4rem}.hero{padding:3rem 0}.columns{grid-template-columns:1fr}.wrap{width:calc(100% - 2rem)}}@media(max-width:550px){.examples{grid-template-columns:1fr}section{padding:2.5rem 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+
+.case-index a{display:block;padding:1.15rem 1.3rem;color:var(--ink);text-decoration:none}.case-index a+a{border-top:1px solid var(--line)}.case-index a:hover{background:#eaf4f1}.case-index span{display:block;color:var(--muted);margin-top:.2rem}
+.bench-heading,.panel-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}.model-note{font-size:.88rem;color:var(--teal);border:1px solid var(--line);padding:.35rem .65rem;border-radius:4px}.bench-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(295px,1fr);gap:1rem}.bench-panel{border:1px solid var(--line);background:white;border-radius:6px;overflow:hidden}.panel-top{padding:.85rem 1rem}.panel-top span{font-size:.87rem;color:var(--muted)}.bench-tabs{padding-left:0}.bench-grid .plot{grid-column:1/-1}.control{padding:1rem}.control label{display:inline-block;margin-top:.65rem}.control output{float:right;color:var(--teal);font-weight:700;margin-top:.65rem}.control input{width:100%;accent-color:var(--teal)}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.9rem;margin-top:.5rem}th,td{padding:.45rem .3rem;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}.control p{font-size:.9rem}@media(max-width:850px){.bench-grid{grid-template-columns:1fr}.bench-heading{display:block}}
+.pilot{padding:1.4rem 1.6rem}.pilot h2{font-size:1.6rem}.pilot dl{margin-bottom:0}.pilot dt{font-weight:700;margin-top:.8rem}.pilot dd{margin:0;color:var(--muted)}.bench-disclosure{border-top:1px solid var(--line);padding:1.3rem 0;margin:0}.bench-heading{padding-top:1rem}</style>
 </head>
 <body id="top">
 <header><nav class="wrap" aria-label="Main navigation"><a class="logo" href="#top">Fieldform</a><div class="navlinks"><a href="#services">Services</a><a href="#semiconductors">Semiconductors</a><a href="#applications">Applications</a><a href="#contact">Contact</a></div></nav></header>
 <main class="wrap">
 <div class="hero">
-<div><h1>Geometry, simulation, and design.</h1><p class="lead">Fieldform helps engineering teams reconstruct and generate geometry, simulate its physical behavior, and optimize designs against measurable performance targets.</p><a class="button" href="#contact">Discuss an engineering project</a></div>
-<figure class="frame"><canvas id="workflow" width="720" height="440" role="img" aria-label="Illustrative progression from candidate geometry to simulated response and a revised design."></canvas><fieldset><legend>Explore the workflow</legend><div class="toggles"><label><input type="radio" name="stage" value="geometry" checked><span>Geometry</span></label><label><input type="radio" name="stage" value="simulation"><span>Simulation</span></label><label><input type="radio" name="stage" value="design"><span>Optimization</span></label></div></fieldset><figcaption id="stage-caption" aria-live="polite">Build a candidate shape from scans, measurements, CAD, or a generative model. Conceptual illustration.</figcaption></figure>
+<div><h1>Optimize geometry for physical performance.</h1><p class="lead">Fieldform helps engineering teams turn CAD or measurements into candidate designs, simulate their response, and verify the finalists. Our first industry focus is inverse lithography and semiconductor packaging.</p><a class="button" href="#contact">Discuss a feasibility study</a></div>
+<aside class="frame pilot"><h2>A pilot with a clear deliverable</h2><dl><dt>You bring</dt><dd>One representative geometry or layout, a target specification, and your current simulation workflow.</dd><dt>We evaluate</dt><dd>Candidate geometries against your baseline using agreed performance and solver-cost metrics.</dd><dt>You get</dt><dd>A short benchmark report, verified candidate designs, and a record of the assumptions and trade-offs.</dd></dl></aside>
 </div>
-<section id="services"><h2>Engineering services</h2><p class="intro">Bring a geometry, a target response, or a simulation bottleneck. We can scope a feasibility study around the data, solver, and acceptance criteria you already use.</p>
+<section id="services"><h2>Engineering services</h2><p class="intro">Use one service or connect the full workflow around a specific design objective.</p>
 <div class="columns">
 <article class="card card-body"><h3>Reconstruct and generate geometry</h3><p>Recover geometry from scans or indirect measurements. Generate candidate shapes and parameterize the features that matter to simulation and fabrication.</p></article>
 <article class="card card-body"><h3>Model the physical response</h3><p>Evaluate electromagnetic or mechanical behavior using finite element or boundary element methods as appropriate. Test learned surrogates against high-fidelity solver outputs where simulation cost limits exploration.</p></article>
@@ -25,130 +28,29 @@
 <section id="semiconductors" class="feature">
 <div><p class="label">Semiconductor focus</p><h2>Inverse lithography</h2><p>Start from a desired wafer pattern and optimize the mask geometry that produces it. A project can compare the printed contours predicted by a reference process model and evaluate edge-placement error and design-rule compliance.</p><p>This focus builds on Haibo Liu’s published work in inverse lithography and research on learned physical surrogates for inverse problems.</p><div class="links"><a href="https://arxiv.org/abs/2209.10814">Inverse lithography paper</a><a href="https://arxiv.org/abs/2604.11375">DiLO preprint</a></div>
 <details><summary>Related proposal: interconnect design</summary><p>For a differential via transition, vary via diameter, spacing, and antipad size under manufacturing constraints. Compare a surrogate-guided search with a solver-driven baseline using the same S-parameter targets, full-wave solve count, and total runtime.</p></details></div>
-<figure class="frame"><canvas id="litho" width="720" height="380" role="img" aria-label="Schematic showing a target wafer pattern, a candidate mask, and a predicted printed pattern."></canvas><figcaption>Target pattern, candidate mask and predicted print. Conceptual illustration.</figcaption></figure>
+<aside class="frame case-index"><a href="#workbench" data-case-link="litho"><b>Explore mask geometry</b><span>Compare baseline and candidate aerial images at a fixed resist threshold.</span></a><a href="#contact"><b>Scope a lithography study</b><span>Bring a mask layout, process model, and target wafer pattern.</span></a></aside>
 </section>
+<details id="workbench" class="bench-disclosure"><summary>Explore interactive design examples</summary>
+<div class="bench-heading"><div><h2 id="workbench-title">Design workbench</h2><p>Explore how changing geometry changes the predicted response.</p></div><p class="model-note">Illustrative models</p></div>
+<fieldset><legend>Design case</legend><div class="toggles bench-tabs">
+<label><input type="radio" name="case" value="litho" checked><span>Inverse lithography</span></label>
+<label><input type="radio" name="case" value="bracket"><span>Automotive bracket</span></label>
+<label><input type="radio" name="case" value="wing"><span>Aircraft wing</span></label>
+</div></fieldset>
+<div class="bench-grid">
+<div class="bench-panel"><div class="panel-top"><h3 id="map-title">Process cross-section</h3><span id="map-note">One-dimensional optical model</span></div><figure><canvas id="field-map" width="780" height="360" role="img" aria-label="Process geometry and modeled response"></canvas><figcaption id="map-caption"></figcaption></figure></div>
+<aside class="bench-panel control"><h3>Design input</h3><label for="parameter" id="parameter-label"></label><output id="parameter-value" for="parameter"></output><input id="parameter" type="range" min="0" max="100" value="0"><p id="design-target"></p><h3>Baseline comparison</h3><table><thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Candidate</th></tr></thead><tbody id="metric-rows"></tbody></table><p id="model-scope"></p></aside>
+<div class="bench-panel plot"><div class="panel-top"><h3 id="plot-title">Aerial image</h3><span id="plot-note">Baseline and candidate</span></div><figure><canvas id="response-plot" width="1080" height="320" role="img" aria-label="Modeled response plot"></canvas><figcaption id="plot-caption"></figcaption></figure></div>
+</div>
+</details>
 <section id="applications"><h2>Applications beyond semiconductors</h2><p class="intro">Illustrative project scopes for automotive and aerospace engineering.</p>
 <div class="examples">
-<article class="card"><canvas id="car" width="650" height="280" role="img" aria-label="Conceptual automotive mounting bracket showing mounting holes and an applied load."></canvas><div class="card-body"><h3>Automotive · Lightweight bracket</h3><p>Vary the ribs and fillets of a mounting bracket to reduce mass while meeting stiffness and stress limits. Check candidate geometries with finite element analysis.</p></div></article>
-<article class="card"><canvas id="air" width="650" height="280" role="img" aria-label="Conceptual aircraft airfoil with a deformed shape traced below the original profile."></canvas><div class="card-body"><h3>Aerospace · Wing geometry under load</h3><p>Compare candidate wing geometries under prescribed loads. Use structural simulation to quantify how thickness and shape affect deflection and mass.</p></div></article>
+<article class="card"><div class="card-body"><h3>Automotive · Lightweight bracket</h3><p>Vary the ribs and fillets of a mounting bracket to reduce mass while meeting stiffness and stress limits. Check candidate geometries with finite element analysis.</p><a href="#workbench" data-case-link="bracket">Explore the bracket model</a></div></article>
+<article class="card"><div class="card-body"><h3>Aerospace · Wing geometry under load</h3><p>Compare candidate wing geometries under prescribed loads. Use structural simulation to quantify how thickness and shape affect deflection and mass.</p><a href="#workbench" data-case-link="wing">Explore the wing model</a></div></article>
 </div></section>
 <section id="contact"><div class="contact"><div><h2>Bring us a design problem.</h2><p>Tell us which geometry you’re working with, what performance you need, and how you evaluate designs today. We can use that to define a first benchmark or feasibility study.</p></div><a class="button email" href="mailto:haibo.liu.research@gmail.com?subject=Fieldform%20engineering%20project">haibo.liu.research@gmail.com</a></div></section>
 </main>
 <footer class="wrap foot"><span>Fieldform · Led by Haibo Liu</span><a href="https://haibo-research.github.io/">Research &amp; publications</a></footer>
-<script>
-const colors = {bg:'#102a32', grid:'#23444a', mint:'#7de3c1', cream:'#f6e2b7', pale:'#cde1df', muted:'#80a5a6'};
-function setup(id) {
-  const canvas = document.getElementById(id);
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return null;
-  ctx.fillStyle = colors.bg;
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
-  ctx.strokeStyle = colors.grid;
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  for (let x = 20; x < canvas.width; x += 24) { ctx.moveTo(x, 0); ctx.lineTo(x, canvas.height); }
-  for (let y = 20; y < canvas.height; y += 24) { ctx.moveTo(0, y); ctx.lineTo(canvas.width, y); }
-  ctx.stroke();
-  return ctx;
-}
-function label(ctx, text, x, y, color = colors.pale) {
-  ctx.fillStyle = color;
-  ctx.font = '21px ui-monospace, monospace';
-  ctx.fillText(text, x, y);
-}
-function curve(ctx, color, width, draw, fill) {
-  ctx.beginPath();
-  ctx.setLineDash([]);
-  draw(ctx);
-  if (fill) { ctx.fillStyle = fill; ctx.fill(); }
-  ctx.lineWidth = width;
-  ctx.strokeStyle = color;
-  ctx.stroke();
-}
-function contour(ctx, x, y, width, height, roundness, color, fill) {
-  curve(ctx, color, 2.5, p => {
-    p.moveTo(x + width * .87, y + height * .07);
-    p.bezierCurveTo(x + width, y + height * .26, x + width * .87, y + height * .93, x + width * .49, y + height * .94);
-    p.bezierCurveTo(x + width * .15, y + height, x - width * .04, y + height * .61, x + width * .09, y + height * .34);
-    p.quadraticCurveTo(x + width * roundness, y - height * .06, x + width * .87, y + height * .07);
-    p.closePath();
-  }, fill);
-}
-const captions = {
-  geometry: 'Build a candidate shape from scans, measurements, CAD, or a generative model. Conceptual illustration.',
-  simulation: 'Evaluate the geometry under physical conditions. The contours illustrate a field response around a component. Conceptual illustration.',
-  design: 'Compare a candidate with the baseline and revise its shape to meet a target. Conceptual illustration.'
-};
-const stageLabels = {
-  geometry: 'Candidate geometry with sample points',
-  simulation: 'Component surrounded by illustrative field contours',
-  design: 'Revised geometry overlaid on the baseline outline'
-};
-function drawWorkflow(stage) {
-  const ctx = setup('workflow');
-  if (!ctx) return;
-  label(ctx, stageLabels[stage], 30, 51);
-  if (stage === 'simulation') {
-    for (let i = 4; i >= 1; i--) {
-      contour(ctx, 145 - i * 18, 126 - i * 11, 430 + i * 36, 177 + i * 23, .32, i % 2 ? colors.muted : colors.mint);
-    }
-    contour(ctx, 145, 126, 430, 177, .32, colors.cream, colors.bg);
-  } else {
-    contour(ctx, 116, 105, 484, 235, .22, stage === 'design' ? colors.muted : colors.mint, '#193e44');
-    if (stage === 'design') {
-      contour(ctx, 144, 123, 428, 201, .42, colors.cream);
-      label(ctx, 'Baseline', 34, 397, colors.muted);
-      label(ctx, 'Revised candidate', 420, 397, colors.cream);
-    } else {
-      for (let i = 0; i < 23; i++) {
-        const x = 202 + i * 13;
-        const y = 186 + (i * 41 % 96);
-        ctx.fillStyle = i % 3 ? colors.pale : colors.cream;
-        ctx.fillRect(x, y, 4, 4);
-      }
-    }
-  }
-  document.getElementById('stage-caption').textContent = captions[stage];
-  ctx.canvas.setAttribute('aria-label', stageLabels[stage] + '. Conceptual illustration.');
-}
-document.querySelectorAll('input[name="stage"]').forEach(input => input.addEventListener('change', () => drawWorkflow(input.value)));
-drawWorkflow('geometry');
-const litho = setup('litho');
-if (litho) {
-  ['Target','Mask','Predicted print'].forEach((name, index) => {
-    const x = 22 + index * 238;
-    label(litho, name, x, 63);
-    litho.strokeStyle = colors.muted;
-    litho.strokeRect(x, 102, 199, 199);
-    litho.fillStyle = index === 1 ? colors.cream : colors.mint;
-    [0,1,2].forEach(row => {
-      const y = 127 + row * 53;
-      if (index === 2) {
-        litho.beginPath(); litho.roundRect(x + 25 + row * 8, y, 139, 24, 11); litho.fill();
-      } else {
-        litho.fillRect(x + 26 + row * 8, y, 136, 23);
-        if (index === 1) {
-          litho.fillRect(x + 21 + row * 8, y - 5, 22, 34);
-          litho.fillRect(x + 149 + row * 8, y - 5, 22, 34);
-        }
-      }
-    });
-  });
-}
-const car = setup('car');
-if (car) {
-  curve(car, colors.mint, 4, p => {p.moveTo(123,200);p.lineTo(165,104);p.lineTo(261,85);p.lineTo(390,144);p.lineTo(508,145);p.lineTo(536,207);p.lineTo(123,207);p.closePath();}, '#1a454c');
-  [[180,168],[472,176]].forEach(([x,y]) => curve(car,colors.pale,3,p => p.arc(x,y,16,0,2*Math.PI), colors.bg));
-  curve(car, colors.cream, 4, p => {p.moveTo(275,39);p.lineTo(275,110);p.lineTo(264,98);p.moveTo(275,110);p.lineTo(286,98);});
-  label(car, 'Applied load', 298, 57, colors.cream);
-}
-const air = setup('air');
-if (air) {
-  curve(air, colors.mint, 3.5, p => {p.moveTo(107,138);p.bezierCurveTo(163,65,329,86,569,145);p.bezierCurveTo(348,153,170,177,107,138);p.closePath();}, '#1a454c');
-  curve(air, colors.cream, 3, p => {p.moveTo(107,138);p.bezierCurveTo(212,145,382,191,565,208);});
-  label(air, 'Reference section', 139, 56, colors.mint);
-  label(air, 'Deformed profile', 322, 246, colors.cream);
-}
-</script>
+<script src="workbench.js" defer></script>
 </body>
 </html>
