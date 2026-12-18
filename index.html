@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Fieldform connects geometry reconstruction and generation, physics simulation, and engineering optimization, with a focus on computational lithography.">
+<meta name="description" content="Fieldform is developing a physics-guided design agent for engineering geometry, starting with inverse lithography and semiconductor interconnects.">
 <title>Fieldform — Geometry, Simulation &amp; Design</title>
 <link rel="icon" href="assets/fieldform-mark.svg?v=1" type="image/svg+xml">
 <style>
@@ -14,15 +14,27 @@
 .pilot{padding:1.4rem 1.6rem}.pilot h2{font-size:1.6rem}.pilot dl{margin-bottom:0}.pilot dt{font-weight:700;margin-top:.8rem}.pilot dd{margin:0;color:var(--muted)}.bench-disclosure{border-top:1px solid var(--line);padding:1.3rem 0;margin:0}.bench-heading{padding-top:1rem}.photo{overflow:hidden;background:#122329;color:#fff;position:relative;isolation:isolate}.hero-photo,.feature-photo{border-radius:7px}.photo img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}.hero-photo img{aspect-ratio:1.26}.card-photo img{aspect-ratio:1.85}.photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:1.65rem .85rem .6rem;color:#fff;background:linear-gradient(transparent,#071318ec);font-size:.82rem;letter-spacing:.015em}.photo img{color:white}.examples .card-body{padding-top:1.35rem}
 .technology-figure{background:#112a35}.technology-figure svg{display:block;width:100%;height:auto;background-color:#112a35;background-image:linear-gradient(#26444c66 1px,transparent 1px),linear-gradient(90deg,#26444c66 1px,transparent 1px);background-size:18px 18px}.technology-figure svg text{fill:#e2efed;font:13px ui-monospace,monospace;text-anchor:middle}.technology-figure svg .diagram-small{font-size:11px}.diagram-arrow{fill:none;stroke:#a5c6c8;stroke-width:1.5}.technology-figure figcaption{padding:.55rem .85rem;color:#d9e9e8;border-top:1px solid #36525a}.technology-grid .links{margin-top:.85rem}
 .technology-grid{grid-template-columns:1fr}.technology-grid>.card{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:center;padding:.9rem;gap:1rem}.technology-figure.paper-figure{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden}.paper-figure img{display:block;width:100%;height:auto;max-height:390px;object-fit:contain;padding:.65rem}.paper-figure figcaption{color:var(--muted);border-color:var(--line)}.paper-pair{display:grid;grid-template-columns:1fr 1fr;text-align:center;gap:.3rem;font-size:.85rem;color:var(--muted);padding-bottom:.5rem}.paper-figure a{display:block}.paper-figure figcaption a{display:inline}@media(max-width:750px){.technology-grid>.card{grid-template-columns:1fr;padding:.65rem;gap:.25rem}.technology-grid .card-body{padding:.55rem}}
+.agent-loop{list-style:none;padding:0;margin:1.4rem 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}.agent-loop li{padding:1rem;border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:4px;background:var(--white)}.agent-loop p{margin:.55rem 0 0}.agent-example{max-width:80ch}@media(max-width:850px){.agent-loop{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.agent-loop{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
-<header><nav class="wrap" aria-label="Main navigation"><a class="logo" href="#top"><img src="assets/fieldform-mark.svg?v=1" width="34" height="34" alt="">Fieldform</a><div class="navlinks"><a href="#services">Services</a><a href="#semiconductors">Semiconductors</a><a href="#applications">Applications</a><a href="#technology">Technology</a><a href="#contact">Contact</a></div></nav></header>
+<header><nav class="wrap" aria-label="Main navigation"><a class="logo" href="#top"><img src="assets/fieldform-mark.svg?v=1" width="34" height="34" alt="">Fieldform</a><div class="navlinks"><a href="#agent">Design Agent</a><a href="#services">Services</a><a href="#semiconductors">Semiconductors</a><a href="#applications">Applications</a><a href="#technology">Technology</a><a href="#contact">Contact</a></div></nav></header>
 <main class="wrap">
 <div class="hero">
-<div><h1>Optimize geometry for physical performance.</h1><p class="lead">Fieldform helps engineering teams turn CAD or measurements into candidate designs, simulate their response, and verify the finalists. Our first industry focus is inverse lithography and semiconductor packaging.</p><a class="button" href="#contact">Discuss a feasibility study</a></div>
+<div><h1>From a design target to a verified geometry.</h1><p class="lead">Fieldform is developing a physics-guided design agent that proposes geometries, uses learned simulators to screen them, and calls a reference solver to verify promising candidates. Our first applications are inverse lithography and semiconductor interconnects.</p><a class="button" href="#contact">Discuss a feasibility study</a></div>
 <figure class="photo hero-photo"><img src="assets/package.webp" alt="Macro view of a semiconductor package with exposed silicon dies and substrate traces" fetchpriority="high"><figcaption>Semiconductor package · Concept image</figcaption></figure>
 </div>
+<section id="agent" aria-labelledby="agent-title">
+<h2 id="agent-title">The design agent we’re building</h2>
+<p class="intro">An engineer sets the target, design bounds, and simulation budget. The agent coordinates the design loop and reports which candidates meet the agreed criteria.</p>
+<ol class="agent-loop">
+<li><h3>Propose</h3><p>Generate or modify geometry within the engineer’s design and manufacturing rules.</p></li>
+<li><h3>Screen</h3><p>Use a learned simulator to estimate the physical response and prioritize candidates.</p></li>
+<li><h3>Verify</h3><p>Run a reference solver on shortlisted or uncertain candidates and compare against the baseline.</p></li>
+<li><h3>Revise</h3><p>Use the verification results to choose the next design change, or stop when the target or budget is reached.</p></li>
+</ol>
+<p class="agent-example"><strong>Interconnect pilot.</strong> Given a frequency band and S-parameter targets, explore via and antipad dimensions, then use the engineer’s full-wave solver to check finalists. Compare verified performance, full-wave solve count, and total runtime against the existing workflow.</p>
+</section>
 <section id="services"><h2>Engineering services</h2><p class="intro">Use one service or connect the full workflow around a specific design objective.</p>
 <div class="columns">
 <article class="card card-body"><h3>Reconstruct and generate geometry</h3><p>Recover geometry from scans or indirect measurements. Generate candidate shapes and parameterize the features that matter to simulation and fabrication.</p></article>
